@@ -1,7 +1,7 @@
 # SUCER-qm 
 ### Saccharide pUcker Conformation and Energy exploreR using quantum mechanics
 
-![Example for xylose](xylose.gif)
+![Example for xylose](xylose_gif.gif)
 
 ## Overview
 - sucer-QM includes two Python packages (pucker_gen and pucker_analysis) that enable the generation and energetic exploration of puckered conformations for any 5-membered (furanose) or 6-membered (pyranose) substituted ring. While the program is designed with monosaccharides in mind, it is compatible with almost all 5- and 6- membered rings.
